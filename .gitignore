@@ -1,0 +1,13 @@
+node_modules
+.next
+.env
+.env.local
+.env.production
+.DS_Store
+.vercel
+npm-debug.log*
+tsconfig.tsbuildinfo
+
+# Temporarily ignored because Git crashes while staging generated animation frames
+public/images/tick_product_angles/
+public/images/tick_mascot_phone_frames_cropped/
